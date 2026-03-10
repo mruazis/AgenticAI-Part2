@@ -1,0 +1,40 @@
+# Sample Knowledge Base - WhatsApp Chatbot FAQ
+
+This file serves as a sample knowledge source for the RAG (Retrieval-Augmented Generation) chatbot. Replace or extend this content with your own documentation, FAQ, or product information.
+
+## About This Chatbot
+
+This is a WhatsApp chatbot integrated with OpenAI GPT-4 and RAG. It can answer questions based on the knowledge you provide here.
+
+## Frequently Asked Questions
+
+### General
+
+**What can this chatbot do?**
+The chatbot responds to your messages using an AI model (GPT-4o Mini) enhanced with retrieval-augmented generation. It searches this knowledge base to provide accurate, context-aware answers. It can greet you, answer FAQ-style questions, and help with topics covered in the knowledge base.
+
+**What are your hours?**
+The chatbot is available 24/7. You can send a message at any time and receive a response.
+
+**How do I get started?**
+Simply send a greeting like "Hi" or "Hello" to start a conversation. Ask questions related to the topics in the knowledge base for the best results.
+
+### Technical
+
+**What technologies power this chatbot?**
+The chatbot uses WAHA for WhatsApp connectivity, n8n for workflow orchestration, Langflow for the RAG pipeline, and OpenAI GPT-4o Mini for natural language understanding and generation.
+
+**Is my data secure?**
+Messages are processed through the configured services. Do not share sensitive personal information. Refer to the project's privacy and security documentation.
+
+**Can I add my own knowledge?**
+Yes. Add new text files or PDFs to the knowledge folder and re-run the Langflow Load Data Flow to ingest them. See docs/LANGFLOW_SETUP.md for instructions.
+
+## Example Questions the Chatbot Can Answer
+
+- What can this chatbot do?
+- What are your hours?
+- How do I get started?
+- What technologies power this chatbot?
+
+For questions outside the knowledge base, the chatbot will politely indicate it doesn't have that information and offer to help with other topics.
